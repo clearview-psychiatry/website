@@ -1,3 +1,5 @@
 User-agent: *
 Disallow: /controlled/
 Disallow: /schedule/
+
+Sitemap: https://clearview-psychiatry.com/sitemap.xml
